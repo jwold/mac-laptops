@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Every Mac Laptop Size, Explained</title>
+    <style>
+        :root {
+            --text: #1d1d1f;
+            --muted: #6e6e73;
+            --light: #f5f5f7;
+            --white: #ffffff;
+            --border: #e0e0e0;
+            --air-accent: #5ba0d6;
+            --pro-accent: #2d2d2d;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', sans-serif;
+            color: var(--text);
+            background: var(--white);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Hero */
+        .hero {
+            text-align: center;
+            padding: 6rem 2rem 4rem;
+            background: var(--light);
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            line-height: 1.1;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--muted);
+            max-width: 550px;
+            margin: 0 auto;
+        }
+
+        /* Section */
+        .section {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.5rem;
+        }
+
+        .section-header p {
+            color: var(--muted);
+            font-size: 1.05rem;
+        }
+
+        .divider {
+            border: none;
+            border-top: 1px solid var(--border);
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        /* Laptop Cards */
+        .laptops {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+        }
+
+        .laptop {
+            background: var(--light);
+            border-radius: 16px;
+            padding: 2rem;
+            position: relative;
+            transition: transform 0.2s;
+        }
+
+        .laptop:hover {
+            transform: translateY(-2px);
+        }
+
+        .laptop-badge {
+            display: inline-block;
+            font-size: 0.7rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            padding: 0.3rem 0.7rem;
+            border-radius: 20px;
+            margin-bottom: 1rem;
+        }
+
+        .badge-air {
+            background: #deedf8;
+            color: #2a6fa0;
+        }
+
+        .badge-pro {
+            background: #e0e0e0;
+            color: #1d1d1f;
+        }
+
+        .laptop-screen {
+            width: 100%;
+            aspect-ratio: 16/10;
+            background: #1d1d1f;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .screen-size {
+            color: #ffffff;
+            font-size: 2.5rem;
+            font-weight: 700;
+            opacity: 0.9;
+        }
+
+        .screen-size span {
+            font-size: 1rem;
+            font-weight: 400;
+            opacity: 0.6;
+        }
+
+        .laptop h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+        }
+
+        .laptop .subtitle {
+            color: var(--muted);
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .specs {
+            list-style: none;
+        }
+
+        .specs li {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid var(--border);
+            font-size: 0.85rem;
+        }
+
+        .specs li:last-child {
+            border-bottom: none;
+        }
+
+        .specs .label {
+            color: var(--muted);
+        }
+
+        .specs .value {
+            font-weight: 500;
+            text-align: right;
+        }
+
+        .price {
+            margin-top: 1.2rem;
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+
+        .price span {
+            font-size: 0.85rem;
+            font-weight: 400;
+            color: var(--muted);
+        }
+
+        /* Comparison */
+        .comparison {
+            background: var(--light);
+            border-radius: 16px;
+            padding: 2.5rem;
+            margin-top: 2rem;
+        }
+
+        .comparison h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+        }
+
+        .compare-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .compare-item h4 {
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+        }
+
+        .compare-item p {
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
+
+        /* Who it's for */
+        .use-cases {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .use-case {
+            background: var(--light);
+            border-radius: 16px;
+            padding: 2rem;
+        }
+
+        .use-case .emoji {
+            font-size: 2rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .use-case h4 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+        }
+
+        .use-case p {
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
+
+        .use-case .pick {
+            margin-top: 0.8rem;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--air-accent);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 3rem 2rem;
+            color: var(--muted);
+            font-size: 0.8rem;
+            border-top: 1px solid var(--border);
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .laptops { grid-template-columns: 1fr; }
+            .compare-row { grid-template-columns: 1fr; gap: 1rem; }
+            .use-cases { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>Every Mac Laptop Size,<br>Explained.</h1>
+        <p>A simple guide to the current MacBook lineup — what's different, who each one is for, and how to choose.</p>
+    </section>
+
+    <!-- MacBook Air -->
+    <div class="section">
+        <div class="section-header">
+            <h2>MacBook Air</h2>
+            <p>Thin, light, fanless. The everyday Mac for most people.</p>
+        </div>
+
+        <div class="laptops">
+            <div class="laptop">
+                <span class="laptop-badge badge-air">MacBook Air</span>
+                <div class="laptop-screen">
+                    <div class="screen-size">13.6<span>"</span></div>
+                </div>
+                <h3>MacBook Air 13"</h3>
+                <p class="subtitle">M5 chip &middot; The ultraportable</p>
+                <ul class="specs">
+                    <li><span class="label">Chip</span><span class="value">M5 (10-core CPU, 8-core GPU)</span></li>
+                    <li><span class="label">Memory</span><span class="value">16GB (up to 32GB)</span></li>
+                    <li><span class="label">Weight</span><span class="value">2.7 lbs / 1.23 kg</span></li>
+                    <li><span class="label">Battery</span><span class="value">Up to 18 hours</span></li>
+                    <li><span class="label">Ports</span><span class="value">2x USB-C, MagSafe, headphone</span></li>
+                    <li><span class="label">Display</span><span class="value">Liquid Retina, 500 nits</span></li>
+                </ul>
+                <p class="price">$1,099 <span>starting</span></p>
+            </div>
+
+            <div class="laptop">
+                <span class="laptop-badge badge-air">MacBook Air</span>
+                <div class="laptop-screen">
+                    <div class="screen-size">15.3<span>"</span></div>
+                </div>
+                <h3>MacBook Air 15"</h3>
+                <p class="subtitle">M5 chip &middot; More screen, same slim build</p>
+                <ul class="specs">
+                    <li><span class="label">Chip</span><span class="value">M5 (10-core CPU, 10-core GPU)</span></li>
+                    <li><span class="label">Memory</span><span class="value">16GB (up to 32GB)</span></li>
+                    <li><span class="label">Weight</span><span class="value">3.3 lbs / 1.51 kg</span></li>
+                    <li><span class="label">Battery</span><span class="value">Up to 18 hours</span></li>
+                    <li><span class="label">Ports</span><span class="value">2x USB-C, MagSafe, headphone</span></li>
+                    <li><span class="label">Display</span><span class="value">Liquid Retina, 500 nits</span></li>
+                </ul>
+                <p class="price">$1,299 <span>starting</span></p>
+            </div>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <!-- MacBook Pro -->
+    <div class="section">
+        <div class="section-header">
+            <h2>MacBook Pro</h2>
+            <p>Pro chips, XDR display, active cooling. Built for serious work.</p>
+        </div>
+
+        <div class="laptops">
+            <div class="laptop">
+                <span class="laptop-badge badge-pro">MacBook Pro</span>
+                <div class="laptop-screen">
+                    <div class="screen-size">14.2<span>"</span></div>
+                </div>
+                <h3>MacBook Pro 14"</h3>
+                <p class="subtitle">M5 / M5 Pro / M5 Max</p>
+                <ul class="specs">
+                    <li><span class="label">Chips</span><span class="value">M5, M5 Pro, or M5 Max</span></li>
+                    <li><span class="label">Memory</span><span class="value">16GB up to 128GB</span></li>
+                    <li><span class="label">Weight</span><span class="value">~3.5 lbs / 1.6 kg</span></li>
+                    <li><span class="label">Battery</span><span class="value">Up to 24 hours</span></li>
+                    <li><span class="label">Ports</span><span class="value">3x USB-C, HDMI, SD, MagSafe</span></li>
+                    <li><span class="label">Display</span><span class="value">Liquid Retina XDR, 1600 nits</span></li>
+                </ul>
+                <p class="price">$1,599 <span>starting (M5)</span></p>
+            </div>
+
+            <div class="laptop">
+                <span class="laptop-badge badge-pro">MacBook Pro</span>
+                <div class="laptop-screen">
+                    <div class="screen-size">16.2<span>"</span></div>
+                </div>
+                <h3>MacBook Pro 16"</h3>
+                <p class="subtitle">M5 Pro / M5 Max &middot; The powerhouse</p>
+                <ul class="specs">
+                    <li><span class="label">Chips</span><span class="value">M5 Pro or M5 Max</span></li>
+                    <li><span class="label">Memory</span><span class="value">Up to 128GB</span></li>
+                    <li><span class="label">Weight</span><span class="value">~4.8 lbs / 2.16 kg</span></li>
+                    <li><span class="label">Battery</span><span class="value">Up to 24 hours</span></li>
+                    <li><span class="label">Ports</span><span class="value">3x USB-C, HDMI, SD, MagSafe</span></li>
+                    <li><span class="label">Display</span><span class="value">Liquid Retina XDR, 1600 nits</span></li>
+                </ul>
+                <p class="price">$2,699 <span>starting (M5 Pro)</span></p>
+            </div>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <!-- Air vs Pro -->
+    <div class="section">
+        <div class="section-header">
+            <h2>Air vs. Pro — What's the Difference?</h2>
+        </div>
+
+        <div class="comparison">
+            <h3>Key Differences</h3>
+            <div class="compare-row">
+                <div class="compare-item">
+                    <h4>Cooling</h4>
+                    <p>The Air is completely fanless — silent, but throttles under sustained heavy loads. The Pro has active cooling fans for sustained peak performance.</p>
+                </div>
+                <div class="compare-item">
+                    <h4>Display</h4>
+                    <p>Air gets Liquid Retina (500 nits). Pro gets Liquid Retina XDR with ProMotion — 1600 nits peak HDR brightness and 120Hz adaptive refresh.</p>
+                </div>
+            </div>
+            <div class="compare-row">
+                <div class="compare-item">
+                    <h4>Ports</h4>
+                    <p>Air has 2 USB-C ports. Pro has 3 USB-C plus HDMI, SD card slot — no dongles needed for common connections.</p>
+                </div>
+                <div class="compare-item">
+                    <h4>Battery</h4>
+                    <p>Air gets up to 18 hours. Pro pushes up to 24 hours — the longest battery life ever in a Mac.</p>
+                </div>
+            </div>
+            <div class="compare-row">
+                <div class="compare-item">
+                    <h4>Chip Options</h4>
+                    <p>Air comes with the base M5 only. Pro offers M5, M5 Pro, and M5 Max for scaling to heavy creative and development workloads.</p>
+                </div>
+                <div class="compare-item">
+                    <h4>Thunderbolt</h4>
+                    <p>Air and base Pro use Thunderbolt 4. The M5 Pro/Max models upgrade to Thunderbolt 5 for faster external storage and displays.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <hr class="divider">
+
+    <!-- Who it's for -->
+    <div class="section">
+        <div class="section-header">
+            <h2>Which One Is Right for You?</h2>
+        </div>
+
+        <div class="use-cases">
+            <div class="use-case">
+                <div class="emoji">&#9997;&#65039;</div>
+                <h4>Students &amp; Everyday Use</h4>
+                <p>Web browsing, writing, light photo editing, streaming. You want something light that lasts all day.</p>
+                <p class="pick">&#8594; MacBook Air 13"</p>
+            </div>
+            <div class="use-case">
+                <div class="emoji">&#128187;</div>
+                <h4>Remote Workers &amp; Creatives</h4>
+                <p>Lots of multitasking, design work, presentations. You want more screen without the bulk of a Pro.</p>
+                <p class="pick">&#8594; MacBook Air 15"</p>
+            </div>
+            <div class="use-case">
+                <div class="emoji">&#127912;</div>
+                <h4>Designers &amp; Developers</h4>
+                <p>Xcode, Figma, photo/video editing, compiling code. You need sustained performance and a brilliant display.</p>
+                <p class="pick">&#8594; MacBook Pro 14"</p>
+            </div>
+            <div class="use-case">
+                <div class="emoji">&#127909;</div>
+                <h4>Video Editors &amp; 3D Artists</h4>
+                <p>8K timelines, large ML models, 3D rendering. You need maximum power and the biggest screen.</p>
+                <p class="pick">&#8594; MacBook Pro 16"</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Specs and prices based on Apple's current lineup as of March 2026. Prices are USD and may vary by region.</p>
+    </footer>
+
+</body>
+</html>
